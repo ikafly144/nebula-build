@@ -74,7 +74,7 @@ jobs:
         if: steps.check.outputs.needs_build == 'true'
         uses: actions/setup-dotnet@v4
         with:
-          dotnet-version: '6.0.x'
+          dotnet-version: '11.0.x'
 
       - name: Checkout NebulaLoader source
         if: steps.check.outputs.needs_build == 'true'
